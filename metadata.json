@@ -1,0 +1,8 @@
+{
+  "name": "Pagina de Vendas Dr Murilo Romanini",
+  "description": "Pagina de vendas para advocacia tributaria do Dr. Murilo Romanini Leite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
